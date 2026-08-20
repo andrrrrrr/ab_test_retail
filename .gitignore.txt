@@ -1,0 +1,14 @@
+# Python
+__pycache__
+.pyc
+.ipynb_checkpoints
+
+# Data (чтобы случайно не залить большие файлы)
+.xlsx
+.xls
+.csv
+!cumulative_metrics.csv
+
+# IDE
+.vscode
+.idea
