@@ -3,7 +3,7 @@ __pycache__
 .pyc
 .ipynb_checkpoints
 
-# Data (чтобы случайно не залить большие файлы)
+# Data
 .xlsx
 .xls
 .csv
